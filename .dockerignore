@@ -1,0 +1,9 @@
+# Host-specific installs: the image installs its own
+**/node_modules
+**/.venv
+**/dist
+**/__pycache__
+# Never bake secrets or local data into the image
+**/.env
+backend/data
+.git
